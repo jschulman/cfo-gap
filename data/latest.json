@@ -1,16 +1,16 @@
 {
   "metadata": {
     "source": "The CFO Gap",
-    "last_updated": "2026-11-30",
-    "as_of_date": "2026-11-30",
-    "generated_at": "2026-11-30T09:30:01.348Z",
+    "last_updated": "2026-12-01",
+    "as_of_date": "2026-12-01",
+    "generated_at": "2026-12-01T09:30:01.850Z",
     "version": "2.0",
     "next_update": "daily at 03:00 America/Chicago"
   },
   "headline": {
-    "stall_ratio": 0.359,
-    "open_total": 78,
-    "stale_60_plus": 28,
+    "stall_ratio": 0.4026,
+    "open_total": 77,
+    "stale_60_plus": 31,
     "label": "% of currently observed finance listings older than 60 days; hiring-friction proxy"
   },
   "by_sub_sector": [
@@ -29,26 +29,26 @@
     {
       "sub_sector": "infra-rpc-data",
       "open": 4,
-      "stale_60_plus": 2,
-      "stall_ratio": 0.5
+      "stale_60_plus": 3,
+      "stall_ratio": 0.75
     },
     {
       "sub_sector": "custody-wallet",
-      "open": 14,
+      "open": 13,
       "stale_60_plus": 6,
-      "stall_ratio": 0.4286
+      "stall_ratio": 0.4615
+    },
+    {
+      "sub_sector": "rwa-tokenization",
+      "open": 3,
+      "stale_60_plus": 1,
+      "stall_ratio": 0.3333
     },
     {
       "sub_sector": "fintech-crypto-hybrid",
-      "open": 42,
-      "stale_60_plus": 11,
-      "stall_ratio": 0.2619
-    },
-    {
-      "sub_sector": "crypto-unclassified",
-      "open": 0,
-      "stale_60_plus": 0,
-      "stall_ratio": null
+      "open": 41,
+      "stale_60_plus": 12,
+      "stall_ratio": 0.2927
     },
     {
       "sub_sector": "stablecoin-issuer",
@@ -75,10 +75,10 @@
       "stall_ratio": null
     },
     {
-      "sub_sector": "rwa-tokenization",
-      "open": 2,
+      "sub_sector": "crypto-unclassified",
+      "open": 0,
       "stale_60_plus": 0,
-      "stall_ratio": 0
+      "stall_ratio": null
     }
   ],
   "timeseries": [
@@ -1239,10 +1239,16 @@
       "stall_ratio": 0.359,
       "open_total": 78,
       "stale_60_plus": 28
+    },
+    {
+      "date": "2026-12-01",
+      "stall_ratio": 0.4026,
+      "open_total": 77,
+      "stale_60_plus": 31
     }
   ],
   "hiring_velocity": {
-    "opened_7d": 8,
+    "opened_7d": 5,
     "opened_30d": 30
   }
 }
