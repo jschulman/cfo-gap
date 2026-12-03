@@ -1,16 +1,16 @@
 {
   "metadata": {
     "source": "The CFO Gap",
-    "last_updated": "2026-12-02",
-    "as_of_date": "2026-12-02",
-    "generated_at": "2026-12-02T09:30:01.443Z",
+    "last_updated": "2026-12-03",
+    "as_of_date": "2026-12-03",
+    "generated_at": "2026-12-03T09:30:01.488Z",
     "version": "2.0",
     "next_update": "daily at 03:00 America/Chicago"
   },
   "headline": {
-    "stall_ratio": 0.4026,
-    "open_total": 77,
-    "stale_60_plus": 31,
+    "stall_ratio": 0.4177,
+    "open_total": 79,
+    "stale_60_plus": 33,
     "label": "% of currently observed finance listings older than 60 days; hiring-friction proxy"
   },
   "by_sub_sector": [
@@ -23,8 +23,8 @@
     {
       "sub_sector": "infra-rpc-data",
       "open": 4,
-      "stale_60_plus": 3,
-      "stall_ratio": 0.75
+      "stale_60_plus": 4,
+      "stall_ratio": 1
     },
     {
       "sub_sector": "defi-trading",
@@ -46,9 +46,9 @@
     },
     {
       "sub_sector": "fintech-crypto-hybrid",
-      "open": 42,
-      "stale_60_plus": 12,
-      "stall_ratio": 0.2857
+      "open": 43,
+      "stale_60_plus": 13,
+      "stall_ratio": 0.3023
     },
     {
       "sub_sector": "stablecoin-issuer",
@@ -64,7 +64,7 @@
     },
     {
       "sub_sector": "l1-l2-foundation",
-      "open": 1,
+      "open": 2,
       "stale_60_plus": 0,
       "stall_ratio": 0
     },
@@ -1251,10 +1251,16 @@
       "stall_ratio": 0.4026,
       "open_total": 77,
       "stale_60_plus": 31
+    },
+    {
+      "date": "2026-12-03",
+      "stall_ratio": 0.4177,
+      "open_total": 79,
+      "stale_60_plus": 33
     }
   ],
   "hiring_velocity": {
-    "opened_7d": 3,
+    "opened_7d": 4,
     "opened_30d": 31
   }
 }
