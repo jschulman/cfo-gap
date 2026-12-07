@@ -1,9 +1,9 @@
 {
   "metadata": {
     "source": "The CFO Gap",
-    "last_updated": "2026-12-06",
-    "as_of_date": "2026-12-06",
-    "generated_at": "2026-12-06T09:30:01.950Z",
+    "last_updated": "2026-12-07",
+    "as_of_date": "2026-12-07",
+    "generated_at": "2026-12-07T09:30:01.936Z",
     "version": "2.0",
     "next_update": "daily at 03:00 America/Chicago"
   },
@@ -1275,10 +1275,16 @@
       "stall_ratio": 0.4125,
       "open_total": 80,
       "stale_60_plus": 33
+    },
+    {
+      "date": "2026-12-07",
+      "stall_ratio": 0.4125,
+      "open_total": 80,
+      "stale_60_plus": 33
     }
   ],
   "hiring_velocity": {
-    "opened_7d": 8,
-    "opened_30d": 30
+    "opened_7d": 7,
+    "opened_30d": 29
   }
 }
