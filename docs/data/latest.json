@@ -1,16 +1,16 @@
 {
   "metadata": {
     "source": "The CFO Gap",
-    "last_updated": "2026-12-17",
-    "as_of_date": "2026-12-17",
-    "generated_at": "2026-12-17T09:30:01.876Z",
+    "last_updated": "2026-12-18",
+    "as_of_date": "2026-12-18",
+    "generated_at": "2026-12-18T09:30:01.759Z",
     "version": "2.0",
     "next_update": "daily at 03:00 America/Chicago"
   },
   "headline": {
-    "stall_ratio": 0.3797,
-    "open_total": 79,
-    "stale_60_plus": 30,
+    "stall_ratio": 0.3875,
+    "open_total": 80,
+    "stale_60_plus": 31,
     "label": "% of currently observed finance listings older than 60 days; hiring-friction proxy"
   },
   "by_sub_sector": [
@@ -34,9 +34,9 @@
     },
     {
       "sub_sector": "defi-trading",
-      "open": 8,
-      "stale_60_plus": 4,
-      "stall_ratio": 0.5
+      "open": 9,
+      "stale_60_plus": 5,
+      "stall_ratio": 0.5556
     },
     {
       "sub_sector": "rwa-tokenization",
@@ -1341,10 +1341,16 @@
       "stall_ratio": 0.3797,
       "open_total": 79,
       "stale_60_plus": 30
+    },
+    {
+      "date": "2026-12-18",
+      "stall_ratio": 0.3875,
+      "open_total": 80,
+      "stale_60_plus": 31
     }
   ],
   "hiring_velocity": {
-    "opened_7d": 6,
+    "opened_7d": 5,
     "opened_30d": 30
   }
 }
