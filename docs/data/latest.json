@@ -1,15 +1,15 @@
 {
   "metadata": {
     "source": "The CFO Gap",
-    "last_updated": "2026-12-22",
-    "as_of_date": "2026-12-22",
-    "generated_at": "2026-12-22T09:30:01.991Z",
+    "last_updated": "2026-12-23",
+    "as_of_date": "2026-12-23",
+    "generated_at": "2026-12-23T09:30:01.637Z",
     "version": "2.0",
     "next_update": "daily at 03:00 America/Chicago"
   },
   "headline": {
-    "stall_ratio": 0.443,
-    "open_total": 79,
+    "stall_ratio": 0.4545,
+    "open_total": 77,
     "stale_60_plus": 35,
     "label": "% of currently observed finance listings older than 60 days; hiring-friction proxy"
   },
@@ -46,9 +46,9 @@
     },
     {
       "sub_sector": "fintech-crypto-hybrid",
-      "open": 40,
+      "open": 38,
       "stale_60_plus": 16,
-      "stall_ratio": 0.4
+      "stall_ratio": 0.4211
     },
     {
       "sub_sector": "stablecoin-issuer",
@@ -1371,10 +1371,16 @@
       "stall_ratio": 0.443,
       "open_total": 79,
       "stale_60_plus": 35
+    },
+    {
+      "date": "2026-12-23",
+      "stall_ratio": 0.4545,
+      "open_total": 77,
+      "stale_60_plus": 35
     }
   ],
   "hiring_velocity": {
-    "opened_7d": 1,
+    "opened_7d": 0,
     "opened_30d": 26
   }
 }
