@@ -1,16 +1,16 @@
 {
   "metadata": {
     "source": "The CFO Gap",
-    "last_updated": "2026-12-23",
-    "as_of_date": "2026-12-23",
-    "generated_at": "2026-12-23T09:30:01.637Z",
+    "last_updated": "2026-12-24",
+    "as_of_date": "2026-12-24",
+    "generated_at": "2026-12-24T09:30:01.866Z",
     "version": "2.0",
     "next_update": "daily at 03:00 America/Chicago"
   },
   "headline": {
-    "stall_ratio": 0.4545,
+    "stall_ratio": 0.4675,
     "open_total": 77,
-    "stale_60_plus": 35,
+    "stale_60_plus": 36,
     "label": "% of currently observed finance listings older than 60 days; hiring-friction proxy"
   },
   "by_sub_sector": [
@@ -28,9 +28,9 @@
     },
     {
       "sub_sector": "custody-wallet",
-      "open": 12,
-      "stale_60_plus": 7,
-      "stall_ratio": 0.5833
+      "open": 11,
+      "stale_60_plus": 6,
+      "stall_ratio": 0.5455
     },
     {
       "sub_sector": "defi-trading",
@@ -46,9 +46,9 @@
     },
     {
       "sub_sector": "fintech-crypto-hybrid",
-      "open": 38,
-      "stale_60_plus": 16,
-      "stall_ratio": 0.4211
+      "open": 39,
+      "stale_60_plus": 18,
+      "stall_ratio": 0.4615
     },
     {
       "sub_sector": "stablecoin-issuer",
@@ -1377,10 +1377,16 @@
       "stall_ratio": 0.4545,
       "open_total": 77,
       "stale_60_plus": 35
+    },
+    {
+      "date": "2026-12-24",
+      "stall_ratio": 0.4675,
+      "open_total": 77,
+      "stale_60_plus": 36
     }
   ],
   "hiring_velocity": {
-    "opened_7d": 0,
-    "opened_30d": 26
+    "opened_7d": 1,
+    "opened_30d": 24
   }
 }
